@@ -1,0 +1,3 @@
+exportPattern("^[[:alpha:]]+")
+importFrom("stats", "uniroot", "pnorm", "qnorm", "rnorm", "runif", "rbinom")
+importFrom("survival", "coxph", "Surv")
